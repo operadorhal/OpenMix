@@ -170,6 +170,9 @@
     ]
   },
   "rpm": {
-    "compression": "gz"
+    "compression": "gz",
+    "fpm": [
+      "--rpm-compression=gzip"
+    ]
   }
 }
