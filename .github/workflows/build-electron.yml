@@ -130,7 +130,7 @@ jobs:
             npx electron-builder --config electron-builder.json --mac dmg zip mas
           else
             echo "Unsigned environment: packaging standard DMG and ZIP (MAS requires Apple Distribution certificates)."
-            npx electron-builder --config electron-builder.json --mac dmg zip
+            CSC_IDENTITY_AUTO_DISCOVERY=false npx electron-builder --config electron-builder.json --mac dmg zip
           fi
 
       - name: Upload macOS Artifacts
