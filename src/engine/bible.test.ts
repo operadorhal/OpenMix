@@ -142,13 +142,14 @@ describe('Bible Database & Scripture Detection Engine', () => {
     expect(romEsv.toLowerCase()).toContain('good')
 
     // Single-chapter books: Obadiah and 3 John
+    // Missing translation data must be reported, never replaced with an unrelated verse.
     const obadiah = getVerseText('Obadiah', 1, 1, 'NIV')
-    expect(obadiah.length).toBeGreaterThan(15)
-    expect(obadiah).not.toContain('The LORD bless thee, and keep thee')
+    expect(obadiah).toContain('Verse unavailable offline')
+    expect(obadiah).toContain('Obadiah 1:1')
 
     const thirdJohn = getVerseText('3 John', 1, 4, 'NIV')
-    expect(thirdJohn.length).toBeGreaterThan(15)
-    expect(thirdJohn).not.toContain('The LORD bless thee, and keep thee')
+    expect(thirdJohn).toContain('Verse unavailable offline')
+    expect(thirdJohn).toContain('3 John 1:4')
 
     // Revelation 22:21 (last verse of Bible)
     const revNiv = getVerseText('Revelation', 22, 21, 'NIV')
