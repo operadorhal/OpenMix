@@ -35,8 +35,7 @@
           "x64"
         ]
       }
-    ],
-    "icon": "src/renderer/public/favicon.ico"
+    ]
   },
   "nsis": {
     "oneClick": false,
