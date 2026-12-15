@@ -19,15 +19,21 @@
     "target": [
       {
         "target": "nsis",
-        "arch": ["x64"]
+        "arch": [
+          "x64"
+        ]
       },
       {
         "target": "zip",
-        "arch": ["x64"]
+        "arch": [
+          "x64"
+        ]
       },
       {
         "target": "appx",
-        "arch": ["x64"]
+        "arch": [
+          "x64"
+        ]
       }
     ],
     "icon": "src/renderer/public/favicon.ico"
@@ -47,22 +53,30 @@
     "displayName": "OpenMix",
     "backgroundColor": "#12141a",
     "showNameOnTiles": true,
-    "languages": ["en-US"],
+    "languages": [
+      "en-US"
+    ],
     "addAutoLaunchExtension": false
   },
   "mac": {
     "target": [
       {
         "target": "dmg",
-        "arch": ["universal"]
+        "arch": [
+          "universal"
+        ]
       },
       {
         "target": "zip",
-        "arch": ["universal"]
+        "arch": [
+          "universal"
+        ]
       },
       {
         "target": "mas",
-        "arch": ["universal"]
+        "arch": [
+          "universal"
+        ]
       }
     ],
     "category": "public.app-category.video",
@@ -84,28 +98,39 @@
     "target": [
       {
         "target": "AppImage",
-        "arch": ["x64"]
+        "arch": [
+          "x64"
+        ]
       },
       {
         "target": "deb",
-        "arch": ["x64"]
+        "arch": [
+          "x64"
+        ]
       },
       {
         "target": "rpm",
-        "arch": ["x64"]
+        "arch": [
+          "x64"
+        ]
       },
       {
         "target": "snap",
-        "arch": ["x64"]
+        "arch": [
+          "x64"
+        ]
       },
       {
         "target": "flatpak",
-        "arch": ["x64"]
+        "arch": [
+          "x64"
+        ]
       }
     ],
     "category": "AudioVideo",
     "synopsis": "Live video production switcher for streaming and recording",
-    "description": "OpenMix is an open-source live video mixer and switcher featuring multi-view compositing, audio mixing, titles, recording, and streaming."
+    "description": "OpenMix is an open-source live video mixer and switcher featuring multi-view compositing, audio mixing, titles, recording, and streaming.",
+    "maintainer": "OpenMix Contributors"
   },
   "snap": {
     "confinement": "classic",
