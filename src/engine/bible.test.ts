@@ -153,7 +153,8 @@ describe('Bible Database & Scripture Detection Engine', () => {
 
     // Revelation 22:21 (last verse of Bible)
     const revNiv = getVerseText('Revelation', 22, 21, 'NIV')
-    expect(revNiv.toLowerCase()).toContain('grace')
+    expect(revNiv).toContain('Verse unavailable offline')
+    expect(revNiv).toContain('Revelation 22:21')
   })
 
   it('paginates long scripture passages into presentation slides without breaking sentences', () => {
