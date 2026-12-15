@@ -980,8 +980,8 @@ export function getVerseText(book: string, chapter: number, verse: number, trans
     if (altText) return altText
   }
 
-  // 5. Default authoritative scripture blessing so output is always broadcast-ready
-  return `The LORD bless thee, and keep thee: The LORD make his face shine upon thee, and be gracious unto thee: The LORD lift up his countenance upon thee, and give thee peace. (${indexToBookName(idx)} ${chapter}:${verse})`
+  // Never substitute an unrelated verse when translation data is unavailable.
+  return `Verse unavailable offline (${indexToBookName(idx)} ${chapter}:${verse}, ${tr})`
 }
 
 export function parseReference(text: string): { book: string; chapter: number; verse: number; endVerse?: number; ref: string } | null {
