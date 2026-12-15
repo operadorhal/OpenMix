@@ -168,5 +168,8 @@
       "--filesystem=xdg-music:rw",
       "--filesystem=xdg-pictures:rw"
     ]
+  },
+  "rpm": {
+    "compression": "gzip"
   }
 }
